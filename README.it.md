@@ -1,5 +1,10 @@
 # K2 CFS RFID — CFG6 SGF1/RH1 R3
 
+> [!WARNING]
+> **Solo per utenti esperti, a proprio rischio.** Sono firmware modificati e non ufficiali per la CFS: un flash non riuscito può renderla inutilizzabile. K2-OpenHost invalida la garanzia del produttore e può danneggiare la stampante in modo irreparabile o, in caso di malfunzionamento, causare un incendio. Gli autori non sono responsabili di danni a cose o a persone. Leggi prima l'[esclusione di responsabilità e i limiti hardware](https://github.com/MzTechnology97/K2-OpenHost/blob/main/docs/it/DISCLAIMER.md).
+
+Parte di [K2-OpenHost](https://github.com/MzTechnology97/K2-OpenHost). Inizia dalla wiki: [firmware della CFS](https://mztechnology97.github.io/K2-OpenHost/it/cfs-firmware/).
+
 **R3 è la versione di riferimento attuale per CFS G32 / applicazione cfs0_000_153.**
 Include lettura RFID con chiavi inviate da Kalico nello stesso ciclo OEM,
 prova dei due UID e geometria vendor in RAM. Mantiene CFG6, API7 e RDG2.

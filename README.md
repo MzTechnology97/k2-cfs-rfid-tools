@@ -1,5 +1,10 @@
 # K2 CFS RFID — CFG6 SGF1/RH1 R3
 
+> [!WARNING]
+> **Experienced users only, at your own risk.** These are modified, unofficial firmware images for the CFS: a failed flash can leave the unit unusable. K2-OpenHost voids the manufacturer's warranty and can damage the printer beyond repair or, in case of malfunction, cause a fire. The authors accept no liability for damage to property or persons. Read the [disclaimer and hardware limitations](https://github.com/MzTechnology97/K2-OpenHost/blob/main/docs/en/DISCLAIMER.md) first.
+
+Part of [K2-OpenHost](https://github.com/MzTechnology97/K2-OpenHost). Start from the wiki: [CFS firmware](https://mztechnology97.github.io/K2-OpenHost/cfs-firmware/).
+
 **R3 is the current reference image for CFS G32 / stock application cfs0_000_153.**
 It adds single-cycle host-key RFID handoff, UID measurement proof and vendor
 spool geometry in RAM, while retaining CFG6, API7 and RDG2 interfaces.
